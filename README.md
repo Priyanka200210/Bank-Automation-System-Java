@@ -47,9 +47,9 @@ Total deposits
 Total withdrawals  
 
 #### Technologies Used
-Java (Core Java)
-Object-Oriented Programming
-Console-based interface
+Java (Core Java)  
+Object-Oriented Programming  
+Console-based interface  
 
 # Author
 Priyanka Kadam
